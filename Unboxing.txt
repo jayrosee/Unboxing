@@ -257,7 +257,7 @@ zoneBtn.BackgroundColor3 = Color3.fromRGB(45,45,45)
 zoneBtn.TextColor3 = Color3.new(1,1,1)
 zoneBtn.Font = Enum.Font.GothamBold
 zoneBtn.TextScaled = true
-zoneBtn.Text = "ZONE: ON"
+zoneBtn.Text = "ZONE: OFF"
 zoneBtn.Parent = frame
 
 Instance.new("UICorner", zoneBtn).CornerRadius = UDim.new(0,10)
